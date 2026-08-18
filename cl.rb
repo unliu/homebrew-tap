@@ -5,21 +5,21 @@
 class Cl < Formula
   desc "CLI launcher for Claude Code / Codex with provider profiles"
   homepage "https://github.com/unliu/cl-launcher"
-  version "0.3.1"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/unliu/cl-launcher/releases/download/v0.3.1/cl-launcher_0.3.1_darwin_amd64.tar.gz"
-      sha256 "4d8474ac3add35c1c0a0ab68bf9665538a2b6cc9895901cfa6cac5d9b55c6d54"
+      url "https://github.com/unliu/cl-launcher/releases/download/v0.4.0/cl-launcher_0.4.0_darwin_amd64.tar.gz"
+      sha256 "1ba4b62017e33c8c06b13250e85043de7a1e11aaeece75f99eef8772a0bb57c7"
 
       define_method(:install) do
         bin.install "cl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/unliu/cl-launcher/releases/download/v0.3.1/cl-launcher_0.3.1_darwin_arm64.tar.gz"
-      sha256 "0f8a4e53bc6812d88838a0bca42931c3fafec9a0423b6b810ae8dfd2bf1268d8"
+      url "https://github.com/unliu/cl-launcher/releases/download/v0.4.0/cl-launcher_0.4.0_darwin_arm64.tar.gz"
+      sha256 "944a2bb9119ef0867e1301a7b8a401051c26d68ffb67451c460e4487cfa4afe3"
 
       define_method(:install) do
         bin.install "cl"
@@ -29,15 +29,15 @@ class Cl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/unliu/cl-launcher/releases/download/v0.3.1/cl-launcher_0.3.1_linux_amd64.tar.gz"
-      sha256 "bf75bee4916a483d541c3e0eea3cfe6bf45e9fd15e63b9ac5ded321f86222bc8"
+      url "https://github.com/unliu/cl-launcher/releases/download/v0.4.0/cl-launcher_0.4.0_linux_amd64.tar.gz"
+      sha256 "35f9e7f882af441c24bca4b8799a4cfc88d96b912f789846db88bbeced72e29f"
       define_method(:install) do
         bin.install "cl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/unliu/cl-launcher/releases/download/v0.3.1/cl-launcher_0.3.1_linux_arm64.tar.gz"
-      sha256 "5c7d18ba812f2a005f9f1ed6a39958ced36e6f531900262479c6de2fcce3967a"
+      url "https://github.com/unliu/cl-launcher/releases/download/v0.4.0/cl-launcher_0.4.0_linux_arm64.tar.gz"
+      sha256 "b535e2c42fc179b0d7a38b46ebe46cbfa35139dd9c289eaf739f5df02db78cef"
       define_method(:install) do
         bin.install "cl"
       end
